@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+/opt/venv/ # for docker's venv
+
+# uv specific
+.uv-cache/
+
+# pytest specific
+.pytest_cache/
+
+# IDE specific
+.idea/
+
+# Environment variables
+.env
+
+# Database files
+*.db
